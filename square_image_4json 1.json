@@ -1,0 +1,61 @@
+{
+  "instruments": [
+    {
+      "id": "63",
+      "instrument_id": "AI-3611-02",
+      "type": "AI",
+      "loop_number": "3611",
+      "channel": "2",
+      "geometry": {
+        "center_x": 1375,
+        "center_y": 1547,
+        "width": 247,
+        "height": 274
+      },
+      "crop_path": "output_New_image4\\crops\\square_63.png",
+      "ocr_text_raw": "AI-3611-02",
+      "ocr_text_norm": "AI-3611-02",
+      "full_tag": "AI 3611 02",
+      "is_valid_tag": true,
+      "connected_to": [
+        {
+          "instrument_id": "AIT361102",
+          "match_distance": 0.0
+        }
+      ]
+    },
+    {
+      "id": "71",
+      "instrument_id": "DPI-3611-17",
+      "type": "DPI",
+      "loop_number": "3611",
+      "channel": "17",
+      "geometry": {
+        "center_x": 3533,
+        "center_y": 1167,
+        "width": 251,
+        "height": 285
+      },
+      "crop_path": "output_New_image4\\crops\\square_71.png",
+      "ocr_text_raw": "DPI-3611-17",
+      "ocr_text_norm": "DPI-3611-17",
+      "full_tag": "DPI 3611 17",
+      "is_valid_tag": true,
+      "connected_to": [
+        {
+          "instrument_id": "DPIT361117",
+          "match_distance": 0.0
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "total_instruments": 2,
+    "with_connections": 2,
+    "without_connections": 0,
+    "loop_numbers": ["3611"],
+    "instrument_types": ["AI", "DPI"],
+    "channels": ["2", "17"],
+    "connection_notes": "Both instruments have single connections to their respective T (transmitter) counterparts"
+  }
+}
